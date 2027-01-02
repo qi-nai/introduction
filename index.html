@@ -301,27 +301,14 @@
   }
   ol.love li .who{font-weight:800;color:var(--accent-deep);display:block;margin-bottom:6px;font-size:16px;}
 
-  /* ===== Two trait cards ===== */
-  ol.traits{list-style:none;margin:0;padding:0;display:grid;gap:18px;counter-reset:tr;}
-  ol.traits li{
-    padding:22px 24px 22px 64px;position:relative;
-    background:#fffaf2;border:2px solid var(--line);border-radius:14px;
+  /* ===== 标签说明（黄底框） ===== */
+  section.card.note-card{
+    background:linear-gradient(135deg,#fff7d6,#ffeeb0);
+    border:1.5px solid var(--poke-yellow-deep);
+    padding:22px 24px;
   }
-  ol.traits li::before{
-    counter-increment:tr;content:counter(tr);
-    position:absolute;left:16px;top:20px;width:34px;height:34px;border-radius:50%;
-    background:linear-gradient(135deg,#ffe14d,var(--poke-yellow));
-    border:2px solid #222;color:#222;font-weight:800;
-    display:grid;place-items:center;font-size:15px;
-    box-shadow:0 4px 10px rgba(242,169,0,.4);
-  }
-  ol.traits li b{color:var(--accent-deep);}
-
-  /* footnote markers (clickable) */
-  .fn{color:var(--accent-deep);font-size:.82em;font-weight:700;margin-left:2px;
-      text-decoration:none;border-bottom:1px dotted var(--accent-soft);
-      cursor:pointer;vertical-align:super;transition:.2s;}
-  .fn:hover{color:var(--poke-yellow-deep);border-bottom-color:var(--poke-yellow-deep);}
+  section.card.note-card > h2{font-size:20px;margin-bottom:12px;}
+  section.card.note-card p{text-indent:0;font-size:15px;}
 
   /* collapsible 情感经历（仅折叠 7 段经历） */
   details.collapse{border:none;padding:0;}
@@ -477,9 +464,9 @@
     <p>人是非常复杂的，标签虽不完全准确，但标签还是能够方便认清自己也方便他人了解自己：</p>
     <div class="tags">
       <span class="tags-label">自我标签：</span>
-      <span class="tag">🏷️Preoccupied attachment <a class="fn" id="ref-1b" href="#fn-1">[1]</a></span>
+      <span class="tag">🏷️Preoccupied attachment</span>
       <span class="tag">🏷️INFP-T</span>
-      <span class="tag">🏷️idealist <a class="fn" id="ref-2a" href="#fn-2">[2]</a></span>
+      <span class="tag">🏷️idealist</span>
       <span class="tag">🏷️giver型人格</span>
     </div>
   </section>
@@ -493,7 +480,7 @@
     <p>因此，我习惯先了解自己的需求，再思考如何满足这些需求；先认识自己的缺点，再寻找改善的方法；先想清楚自己期待怎样的相处方式，再寻找能够彼此契合的人。</p>
     <p>不过，人与人之间的关系终究不是一份可以提前制定好实施计划的项目。我可以规划自己的行为和想法，却无法规划两个人的感情。</p>
     <p>所以，我更愿意把这份文档看作一份现阶段的自我认知报告，而不是对自己的最终定义，更不是要求另一半遵守的使用规范。</p>
-    <p>写这些之前我进行了自我剖析，以求能够更了解自己想要什么、需要什么，以及以后希望怎样。我看了不少相关的心理学视频和书籍以完善自己的想法和观念，如阿尔弗雷德·阿德勒的《自卑与超越》、罗兰·米勒的《亲密关系》等。尽管如此我也明白，现在我描述出来的，都只是我自己认知里的自己，和别人眼中的我不一样，还有很多自己没发现的缺点和毛病被忽略了，如果你发现了，我希望你可以直接告诉我！<a class="fn" id="ref-1a" href="#fn-1">[1]</a></p>
+    <p>写这些之前我进行了自我剖析，以求能够更了解自己想要什么、需要什么，以及以后希望怎样。我看了不少相关的心理学视频和书籍以完善自己的想法和观念，如阿尔弗雷德·阿德勒的《自卑与超越》、罗兰·米勒的《亲密关系》等。尽管如此我也明白，现在我描述出来的，都只是我自己认知里的自己，和别人眼中的我不一样，还有很多自己没发现的缺点和毛病被忽略了，如果你发现了，我希望你可以直接告诉我！</p>
     <p>下面是我现阶段的观念和想法，但我没打算用这些内容把自己的想法死死框住，更不想把整个人生都限定在固化的条条框框里。之后随着阅历不断增长、见过更多不同的人和事、拥有更开阔的见识，这些当下的想法肯定还会持续迭代、慢慢调整。</p>
   </section>
 
@@ -506,16 +493,16 @@
     </details>
     <details class="sub">
       <summary>我的缺点</summary>
-    <p>心理年龄应该会比我实际年龄要小 <a class="fn" id="ref-2b" href="#fn-2">[2]</a>。</p>
+    <p>心理年龄应该会比我实际年龄要小。</p>
     <p>我身高不高，我外貌一般还不怎么会穿搭。</p>
-    <p>从小成长环境很少得到鼓励性反馈 <a class="fn" id="ref-1c" href="#fn-1">[1]</a>，导致的信心不足，很容易受到周围人影响。</p>
+    <p>从小成长环境很少得到鼓励性反馈，导致的信心不足，很容易受到周围人影响。</p>
     <p>我大概是有"昆虫恐惧症"，跟齐木楠雄一样，几乎所有昆虫都会让我感到不适，包括蝴蝶在内，南方蟑螂挺常见的，我遇到都是开门赶走，不会去打，真的遇到蟑螂的话，要么能够开门赶走，要么就一直提心吊胆。</p>
     <p>不太会说话，容易误会，有时候说出来的话，并不是我所想表达的意思，需要重复解释才能完整的表达我想说的。对于这一点我有在看书以求改变《非暴力沟通》《高效演讲》《高情商聊天术》，以及B站上的一些视频。</p>
       <p>"直男思维"，对方的心理感受我可能不能及时地感受到，与人相处过程中会有自以为是的时候，面对没有全面了解或认知之外的事情，喜欢先质疑/反驳，这可能会冒犯到对方，给对方造成不愉快，我真的不是故意的，是生长环境养成的下意识坏行为，我争取能够做到先思考再说话或行动，如果感到不愉快的时候，我希望你能明确地提醒我，我愿意思考原因认识错误并做出相应的改变。</p>
     </details>
     <details class="sub">
       <summary>个人觉得算是优点的地方</summary>
-      <p>对于承诺的事情总会拼尽全力以求说到做到 <a class="fn" id="ref-2c" href="#fn-2">[2]</a>，无论什么原因如果答应的事情做不到我会有强烈的背德感。</p>
+      <p>对于承诺的事情总会拼尽全力以求说到做到，无论什么原因如果答应的事情做不到我会有强烈的背德感。</p>
     <p>待人比较真诚，不会从坏的方向去揣测他人，对待事情我比较喜欢从好的方向去看待去理解。</p>
     <p>遇到问题能够反思，比较善于总结，错了会改，愿意学习，还拥有学习能力，努力改变；挺乐于助人，能帮就帮，不怕麻烦。</p>
     <p>现在的工作是PM，日常制定计划，协调处理人际关系比较多，相比以前的自己做事更有逻辑性，在计划内会更有规划。</p>
@@ -535,7 +522,7 @@
     </details>
     <details class="sub">
       <summary>出现分歧</summary>
-      <p>世界上没有完全相同的两个人，即便是同卵双胞胎基因相似、成长环境相近，也难免会发生争吵。在亲密关系里，当出现问题时，既要重视"你"和"我"作为个体的独立性，也要关注"我们"这个整体，我们需要解决问题而不是解决彼此，两个人出现分歧本身并非问题所在，关键在于要看到分歧背后所反映的价值判断。未来争吵时，无论谁对谁错，我都会主动求和 <a class="fn" id="ref-1d" href="#fn-1">[1]</a>，即便存在分歧，也不应逃避沟通，通过有效的沟通，总能找到一个彼此都能接受的解决方案。</p>
+      <p>世界上没有完全相同的两个人，即便是同卵双胞胎基因相似、成长环境相近，也难免会发生争吵。在亲密关系里，当出现问题时，既要重视"你"和"我"作为个体的独立性，也要关注"我们"这个整体，我们需要解决问题而不是解决彼此，两个人出现分歧本身并非问题所在，关键在于要看到分歧背后所反映的价值判断。未来争吵时，无论谁对谁错，我都会主动求和，即便存在分歧，也不应逃避沟通，通过有效的沟通，总能找到一个彼此都能接受的解决方案。</p>
     </details>
     <details class="sub">
       <summary>出现差异</summary>
@@ -554,7 +541,7 @@
     <details class="sub">
       <summary>婚姻观</summary>
       <p>我不喜欢传统的嫁娶式的婚姻观，觉得婚姻关系并不是从属关系，而是平等且紧密的合作关系</p>
-    <p>在我看来结婚即是两个人对彼此许下一生一世承诺 <a class="fn" id="ref-2d" href="#fn-2">[2]</a>。我们无法选择原生家庭，伴侣是唯一自己能够选择的家庭成员。</p>
+    <p>在我看来结婚即是两个人对彼此许下一生一世承诺。我们无法选择原生家庭，伴侣是唯一自己能够选择的家庭成员。</p>
     </details>
     <details class="sub">
       <summary>家庭观</summary>
@@ -568,11 +555,11 @@
     </details>
     <details class="sub">
       <summary>回复信息</summary>
-      <p>看到未读消息的红点就会想消灭掉，对于所有人来说我都是看到就回信息。如果自己的信息迟迟得不到回应我大概率会很抓狂 <a class="fn" id="ref-1e" href="#fn-1">[1]</a>，不过真的是自己有其他的事情，自己很忙的话我也完全可以理解，在相处中我会是个话痨，真要聊可以聊一天。</p>
+      <p>看到未读消息的红点就会想消灭掉，对于所有人来说我都是看到就回信息。如果自己的信息迟迟得不到回应我大概率会很抓狂，不过真的是自己有其他的事情，自己很忙的话我也完全可以理解，在相处中我会是个话痨，真要聊可以聊一天。</p>
     </details>
     <details class="sub">
       <summary>公开关系</summary>
-      <p>我想要正式确认恋爱关系一个月内就应该公开，将另一半介绍给亲戚朋友，不喜欢藏着掖着 <a class="fn" id="ref-1f" href="#fn-1">[1]</a>。</p>
+      <p>我想要正式确认恋爱关系一个月内就应该公开，将另一半介绍给亲戚朋友，不喜欢藏着掖着。</p>
     </details>
 </section>
 
@@ -607,12 +594,13 @@
   </section>
 
   <!-- 07 自我标签说明 -->
-  <section class="card" id="traits">
-    <h2><span class="pokeball"></span>自我标签说明</h2>
-    <ol class="traits">
-      <li id="fn-1"><b>痴迷型依恋（焦虑型）：</b>这不是一个好的依恋类型，我也想抛弃其中缺点保留优点，但改变行为模式和依恋类型并不容易，四点总结：1、我自己对感情需求比较高，需要比较多陪伴。2、如果发生矛盾，我更希望通过沟通的方式来解决，通过沟通，我能够越来越清楚你需要什么，我能给你什么，也就越能给你带来你想要的。3、我可能会在情绪上给你一定的压力。如果你感受到了，希望你能直接告诉我，而不是一直忍耐，我也愿意在得到反馈后，认真思考直接的表达方式，并作出调整。4、我自己有很强的改变意愿，希望能一起成长。求求了别再让我爱上回避型 <a class="fn" href="#ref-1a">[↩]</a> <a class="fn" href="#ref-1b">[↩2]</a> <a class="fn" href="#ref-1c">[↩3]</a> <a class="fn" href="#ref-1d">[↩4]</a> <a class="fn" href="#ref-1e">[↩5]</a> <a class="fn" href="#ref-1f">[↩6]</a></li>
-      <li id="fn-2"><b>理想主义：</b>我理想中的自己并不是一个永远不被现实改变的人，而是一个即使逐渐了解现实的复杂，也依然愿意保留善意、相信改变可能的人。因为理想主义所以我拥有比较强的同理心，我能够批判性思考，综上原因所以我并不打算改变我的想法，也许今后也不会改变。我有一些观念和想法外人看来太过天真，引用 《葬送的芙莉莲》的一段话：（其实我的内心 从小时候开始就几乎没有改变 只是以理想的大人为目标 装出大人的样子 不断积累到现在而已 我到死前应该都会继续装出大人的样子吧 ） <a class="fn" href="#ref-2a">[↩]</a> <a class="fn" href="#ref-2b">[↩2]</a> <a class="fn" href="#ref-2c">[↩3]</a> <a class="fn" href="#ref-2d">[↩4]</a></li>
-    </ol>
+  <section class="card note-card" id="traits">
+    <h2><span class="pokeball"></span>理想主义</h2>
+    <p>我理想中的自己并不是一个永远不被现实改变的人，而是一个即使逐渐了解现实的复杂，也依然愿意保留善意、相信改变可能的人。因为理想主义所以我拥有比较强的同理心，我能够批判性思考，综上原因所以我并不打算改变我的想法，也许今后也不会改变。我有一些观念和想法外人看来太过天真，引用 《葬送的芙莉莲》的一段话：（其实我的内心 从小时候开始就几乎没有改变 只是以理想的大人为目标 装出大人的样子 不断积累到现在而已 我到死前应该都会继续装出大人的样子吧 ）</p>
+  </section>
+  <section class="card note-card">
+    <h2><span class="pokeball"></span>痴迷型依恋（焦虑型）</h2>
+    <p>这不是一个好的依恋类型，我也想抛弃其中缺点保留优点，但改变行为模式和依恋类型并不容易，四点总结：1、我自己对感情需求比较高，需要比较多陪伴。2、如果发生矛盾，我更希望通过沟通的方式来解决，通过沟通，我能够越来越清楚你需要什么，我能给你什么，也就越能给你带来你想要的。3、我可能会在情绪上给你一定的压力。如果你感受到了，希望你能直接告诉我，而不是一直忍耐，我也愿意在得到反馈后，认真思考直接的表达方式，并作出调整。4、我自己有很强的改变意愿，希望能一起成长。求求了别再让我爱上回避型</p>
   </section>
 
   <footer>— 自我介绍 暨 相处说明书 ~ —</footer>
